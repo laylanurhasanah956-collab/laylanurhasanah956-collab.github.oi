@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile | Layla Nurhasanah</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #061936, #123D70, #398BCB);
+    padding: 35px 15px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Hiasan background */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(2px);
+    z-index: -1;
+}
+
+body::before {
+    width: 300px;
+    height: 300px;
+    background: #5DADE2;
+    opacity: 0.2;
+    top: -100px;
+    left: -100px;
+}
+
+body::after {
+    width: 350px;
+    height: 350px;
+    background: #AED6F1;
+    opacity: 0.15;
+    bottom: -130px;
+    right: -100px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: rgba(255,255,255,0.94);
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    border: 2px solid rgba(255,255,255,0.7);
+}
+
+/* Bagian atas */
+.header {
+    background: linear-gradient(135deg, #0B2545, #21618C, #5DADE2);
+    padding: 40px 20px 55px;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.header .stars {
+    font-size: 25px;
+    letter-spacing: 8px;
+    color: #D6EAF8;
+}
+
+.header h1 {
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin-top: 15px;
+}
+
+.header p {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+    color: #D6EAF8;
+}
+
+/* Foto profil */
+.profile {
+    text-align: center;
+    margin-top: -48px;
+    position: relative;
+}
+
+.avatar {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #D6EAF8, #85C1E9);
+    border: 6px solid white;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    box-shadow: 0 8px 25px rgba(33,97,140,0.25);
+}
+
+.profile h2 {
+    color: #154360;
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+.profile .kelas {
+    display: inline-block;
+    background: #D6EAF8;
+    color: #21618C;
+    padding: 7px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+/* Isi biodata */
+.content {
+    padding: 30px;
+}
+
+.section-title {
+    color: #154360;
+    font-size: 18px;
+    margin-bottom: 18px;
+    border-left: 5px solid #3498DB;
+    padding-left: 12px;
+}
+
+.data {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.card {
+    background: linear-gradient(135deg, #F4F9FD, #E3F2FD);
+    padding: 17px;
+    border-radius: 17px;
+    border: 1px solid #D6EAF8;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(52,152,219,0.18);
+    background: #D6EAF8;
+}
+
+.card .icon {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    font-size: 11px;
+    color: #5D87A8;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #154360;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* Cita-cita */
+.dream {
+    margin-top: 25px;
+    padding: 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #123D70, #3498DB);
+    border-radius: 20px;
+    color: white;
+    position: relative;
+}
+
+.dream h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #D6EAF8;
+}
+
+.dream .quote {
+    font-size: 28px;
+    color: #AED6F1;
+}
+
+.dream p {
+    font-size: 14px;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background: #EAF5FC;
+    padding: 23px 10px;
+    color: #21618C;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.footer .heart {
+    color: #3498DB;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+@media(max-width: 500px) {
+    .data {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .content {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="stars">✦ ✧ ★ ✧ ✦</div>
+        <h1>MY BIODATA</h1>
+        <p>WELCOME TO MY PERSONAL WEBSITE</p>
+    </div>
+
+    <div class="profile">
+        <div class="avatar">👩🏻‍🎓</div>
+        <h2>Layla Nurhasanah</h2>
+        <span class="kelas">XI RPL • SMKN SPP ASAHAN</span>
+    </div>
+
+    <div class="content">
+
+        <h3 class="section-title">✦ Personal Information</h3>
+
+        <div class="data">
+
+            <div class="card">
+                <div class="icon">👤</div>
+                <h3>Nama Lengkap</h3>
+                <p>Layla Nurhasanah</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🏫</div>
+                <h3>Kelas</h3>
+                <p>XI RPL</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎓</div>
+                <h3>Asal Sekolah</h3>
+                <p>SMKN SPP ASAHAN</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎂</div>
+                <h3>Tempat, Tanggal Lahir</h3>
+                <p>Rawang, 10 Agustus 2009</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🏡</div>
+                <h3>Alamat</h3>
+                <p>Rawang Lama</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎨</div>
+                <h3>Hobi</h3>
+                <p>Nari & Sepak Bola</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🕌</div>
+                <h3>Agama</h3>
+                <p>Islam</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎀</div>
+                <h3>Usia</h3>
+                <p>17 Tahun</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">♀️</div>
+                <h3>Jenis Kelamin</h3>
+                <p>Perempuan</p>
+            </div>
+
+        </div>
+
+        <div class="dream">
+            <div class="quote">❝</div>
+            <h3>MY BIG DREAM</h3>
+            <p>
+                Menjadi penari yang hebat,
+                berbakat, sukses, dan mampu
+                membanggakan kedua orang tua.
+            </p>
+            <div class="quote">❞</div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <div class="heart">💙 ✨ 💙</div>
+        <p>THANK YOU FOR VISITING MY WEBSITE</p>
+        <p>© 2026 | MADE WITH LOVE BY LAYLA</p>
+    </div>
+
+</div>
+
+</body>
+</html>
